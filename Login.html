@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Login Page</title>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="../Lost Found Portal/Assets/CSS/Login.css">
+  <link rel="icon" type="image/x-icon" href="../Lost Found Portal/Assets/Images/Login.svg"></link>
+  <script src="../Assets/JS/Login.js"></script>
+</head>
+<body>
+<a href="index.html" class="home-link">
+  <i class='bx bx-home'></i> Home
+</a>
+
+  <div class="container">
+    <h2>Login</h2>
+    <div>
+      <form action="login.php" method="POST">
+
+        <div class="login-box">
+          <label for="email_or_roll"></label><br>
+          <input type="text" id="email_or_roll" name="email_or_roll" required placeholder="Email or Roll No">
+          <i class='bx bxs-user'></i>
+        </div><br>
+
+        <div class="login-box">
+          <label for="password"></label><br>
+          <input type="password" id="password" name="password" required placeholder="Password">
+          <i class='bx bxs-lock-alt'></i>
+        </div><br>
+
+        <div class="checkbox">
+          <label><input type="checkbox" name="remember"> Remember me</label>
+          <a href="#">Forget Password?</a>
+        </div>
+
+        <button type="submit" class="button" id="Login">Login</button>
+
+      </form>
+
+    </div>
+
+    <div class="signup">
+      <p>Don't have an account? <a href="../Lost Found Portal/Signup.html">Signup</a></p>
+    </div>
+  </div>
+</body> 
+</html>

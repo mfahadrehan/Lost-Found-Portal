@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Report Lost Item</title>
+  <link rel="stylesheet" href="../Lost Found Portal/Assets/CSS/ReportItem.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+  <script src="../Lost Found Portal/Assets/JS/Common.js"></script>
+  <link rel="icon" type="image/x-icon" href="../Lost Found Portal/Assets/Images/Index.svg"></link>
+</head>
+<body>
+
+  <a href="index.html" class="home-link">
+    <i class='bx bx-home'></i> Home
+  </a>
+
+  <div class="form-container">
+    <h2>📌 Report Lost Item</h2>
+    <form>
+      <div class="input-box">
+        <label>Item Name</label>
+        <input type="text" placeholder="e.g. Blue Umbrella" required />
+      </div>
+      <div class="input-box">
+        <label>Contact Info</label>
+        <input type="text" placeholder="Phone or Email" required />
+      </div>
+      <div class="input-box">
+        <label>Lost Location</label>
+        <input type="text" placeholder="e.g. Cafeteria" required />
+      </div>
+      <div class="input-box">
+        <label>Date Lost</label>
+        <input type="date" required />
+      </div>
+      <div class="input-box">
+        <label>Description</label>
+        <textarea placeholder="Details about where and how you lost it..." rows="4" required></textarea>
+      </div>
+      <div class="input-box">
+        <label>Upload Photo</label>
+        <input type="file" accept="image/*" />
+      </div>
+      <button type="submit" class="submit-btn">Submit</button>
+    </form>
+  </div>
+</body>
+</html>

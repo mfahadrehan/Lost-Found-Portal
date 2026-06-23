@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Lost & Found | Home</title>
+  <link rel="stylesheet" href="../Lost Found Portal/Assets/CSS/index.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="../Lost Found Portal/Assets/Images/Index.svg"></link>
+  <script src="../Lost Found Portal/Assets/JS/index.js"></script>
+
+</head>
+  <script>
+    function checkOtherOption() {
+      const select = document.getElementById("locationSelect");
+      const otherInput = document.getElementById("otherLocation");
+      otherInput.style.display = select.value === "Other" ? "inline-block" : "none";
+    }
+  </script>
+  
+<body>
+
+  <header class="top-nav">
+    <a href="Index.html" class="logo">uLost.</a>
+    <nav>
+      <a href="../Lost Found Portal/ReprotItem.html">Report Item</a>
+      <a href="../Lost Found Portal/FoundItem.html">Found Item</a>
+      <a href="../Lost Found Portal/Login.html">Login</a>
+      <a href="../Lost Found Portal/Help.html">Help</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="overlay">
+      <div class="hero-content">
+        <h1>We’ve created <span>2000+</span> happy losers!</h1>
+        <p>uLost reunites Students with Lost & Found Items</p>
+
+        <div class="search-box">
+          <input type="text" placeholder="Key in Library" />
+          <select id="locationSelect"  onchange="checkOtherOption()">
+            <option value="Campus A">NB</option>
+            <option value="Campus B">OB</option>
+            <option value="Campus C">Cafeteria</option>
+            <option value="Campus D">Library</option>
+            <option value="Main Auditorium">Jinnah Auditorium</option>
+            <option value="Masjid">Masjid</option>
+            <option value="Other">Other</option>
+          </select>
+          <input type="text" id="otherLocation" placeholder="Enter location..." style="display:none;">
+          
+          <button><i class='bx bx-search'></i></button>
+          <a href="FoundItem.html" class="found-btn">I’ve found something!</a>
+        </div>
+        <section class="recent-items">
+          <h2>🔎 Recently Reported Items</h2>
+          <div class="items-container" id="itemsContainer">
+          </div>
+        </section>
+      </div>
+      </section>
+    </div>
+    <footer class="site-footer">
+  <p>&copy; 2025 Lost & Found Portal – ULost. All rights reserved.</p>
+  <p>Powered by <a href="#">uLost Office</a> | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+  <div class="footer-icons">
+    <a href="#"><i class='bx bxl-facebook-circle'></i></a>
+    <a href="#"><i class='bx bxl-instagram'></i></a>
+    <a href="#"><i class='bx bxl-linkedin-square'></i></a>
+  </div>
+</footer>
+</body>
+
+</html>

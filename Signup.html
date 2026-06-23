@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Sign Up</title>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="../Lost Found Portal/Assets/CSS/Login.css">
+  <link rel="icon" type="image/x-icon" href="../Lost Found Portal/Assets/Images/Login.svg"></link>
+</head>
+<body>
+<a href="index.html" class="home-link">
+  <i class='bx bx-home'></i> Home
+</a>
+  <div class="container">
+    <h2>Create New Account</h2>
+    <div>
+      <form action="signup.php" method="POST">
+
+        <div class="login-box">
+          <label for="first_name"></label><br>
+          <input type="text" id="first_name" name="first_name" required placeholder="First Name">
+        </div><br>
+
+        <div class="login-box">
+          <label for="last_name"></label><br>
+          <input type="text" id="last_name" name="last_name" required placeholder="Last Name">  
+        </div><br>
+
+        <div class="login-box">
+          <label for="roll_no"></label><br>
+          <input type="text" id="roll_no" name="roll_no" required placeholder="Uni-Roll No">
+        </div><br>
+
+        <div class="login-box">
+          <label for="email"></label><br>
+          <input type="email" id="email" name="email" required placeholder="Email">
+        </div><br>
+
+        <div class="login-box">
+          <label for="password"></label><br>
+          <input type="password" id="password" name="password" required placeholder="Password">
+        </div><br>
+
+        <div class="login-box">
+          <label for="confirm_password"></label><br>
+          <input type="password" id="confirm_password" name="confirm_password" required placeholder="Confirm Password">
+        </div><br>
+
+        <div>
+          <button type="submit" class="button">Register</button>
+        </div>
+
+    </form>
+
+    </div>
+
+    <div class="signup">
+      <p>Already have an account? <a href="login.html">Login</a></p>
+    </div>
+  </div>
+
+</body>
+<!-- <script>
+  document.querySelector('form').addEventListener('submit', function(e) {
+    e.preventDefault(); // Prevent form from submitting the default way
+
+    const formData = new FormData(this);
+
+    fetch('signup.php', {
+      method: 'POST',
+      body: formData
+    })
+    .then(response => response.text()) // or .json() if you're returning JSON
+    .then(data => {
+      // Show a success message or redirect
+      alert('Signup Successful:\n' + data);
+      // Optionally redirect: window.location.href = 'login.html';
+    })
+    .catch(error => {
+      console.error('Error:', error);
+      alert('An error occurred during registration.');
+    });
+  });
+</script> -->
+</html>
